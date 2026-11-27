@@ -1,0 +1,14 @@
+[
+  {
+    "pkg": "ireader.indowebnovel.in",
+    "apk": "ireader-in-indowebnovel-v2.3.apk",
+    "name": "IndoWebNovel",
+    "id": 971142529064073327,
+    "lang": "in",
+    "code": 3,
+    "version": "2.3",
+    "description": "",
+    "nsfw": false,
+    "sourceDir": "main"
+  }
+]
